@@ -18,6 +18,7 @@ During Sprint 2, our backend team focused on enhancing authentication, implement
 
 - **Integration with Backend:** The frontend now communicates with the backend over `localhost:8080`.
 - **Login Process Demonstration:** The login form sends credentials to the backend, receives a JWT token, and stores it for authenticated API requests.
+- **Addition of "Find" page:** now you can find and search for events the events going on around you.
 - **Testing Implementation:**
   - **Cypress Test:** A basic test that verifies UI elements and API interactions.
   - **Unit Tests:** Implemented unit tests with a 1:1 function-to-test ratio.
