@@ -27,8 +27,44 @@ During Sprint 2, our backend team focused on enhancing authentication, implement
 ### **Frontend Tests**
 
 - **Cypress Test:**
-  - A simple Cypress test that verifies login functionality.
-- **Unit Tests:** Implemented tests for React components and API calls.
+  - A simple Cypress test that verifies the application pages functionality.
+  - Login Page Tests: should load the login page successfully, allow user to enter and click buttons, and navigate to different pages.    
+  - Register Component Tests: should render the Register page correctly, allow to type, disable register if incomplete and show validation errors, and navigate to different pages.
+  - Profile Component Tests: should render the profile form correctly, allow user to select or deselect or enter text, open drop downs, and submit form.
+  - Main Page Unit Tests: should render the navigation bar correctly and navigate to different pages correctly.
+  - Forgot Password Page Unit Tests: should render the forgot password form correctly, allow user to enter and navigate.
+
+- **Unit Tests:** Implemented tests for React components and API calls. This one was done using both Jest and Cypress.
+  - Login Page Unit Tests
+    * should render the login form correctly 
+    * should allow user to enter email and password 
+    * should navigate to /home when login button is clicked 
+    * should navigate to /register when 'Click here' is clicked 
+    * should navigate to /forgotpass when 'forgot password' is clicked
+  - Profile Page Unit Tests
+    * should render the profile form correctly 
+    * should allow user to enter profile details
+    * should allow user to select gender
+    * should open and close sports dropdown
+    * should allow user to select and deselect sports preferences
+    * should navigate to /home when form is submitted 
+  - Register Page Unit Tests
+    * should render the register form correctly 
+    * should allow user to enter email and validate input 
+    * should allow user to enter password and validate input
+    * should validate confirm password field
+    * should navigate to /Profile when Register button is clicked
+  - Main Page Unit Tests
+    * should render the main page correctly 
+    * should navigate to /Main when Home button is clicked 
+    * should navigate to /Login when Log In button is clicked 
+    * should navigate to /Register when Get Started button is clicked 
+    * should navigate to /Register when GET STARTED button in the body is clicked 
+  - Forgot Password Page Unit Tests
+    * should render the forgot password form correctly 
+    * should allow user to enter email 
+    * should show alert when reset password is clicked 
+    * should navigate to /login when 'Cancel' is clicked
 
 ### **Backend Tests**
 
