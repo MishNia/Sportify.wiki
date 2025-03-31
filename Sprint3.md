@@ -331,4 +331,6 @@ Here's our Github Project Board - [Sportify Project Board](https://github.com/us
 ## **7. Docs**
 This document is also available in our [Github Wiki Page](https://github.com/MishNia/Sportify/wiki/Sprint3)
 
+Along with this, we also added our design documentation (originally or Atlassian Confluence) onto our [Github Repo](https://github.com/MishNia/Sportify/tree/main/documentation)
+
 ---
