@@ -105,7 +105,33 @@ During Sprint 3, the backend team implemented the event management system. An ev
 ---
 
 ## **2. Frontend Enhancements**
+### **Aesthetic Overhaul and New Features:**
 
+-   **Site Overhaul:**
+
+    -   The site went through a **major aesthetic overhaul** to make it more visually appealing. This includes:
+
+        -   A **new background** for the pages.
+
+        -   A **custom logo** to represent the brand.
+
+-   **My Profile Page:**
+
+    -   A **"My Profile"** page has been added, where users can view their profile information.
+
+-   **Event Creation via Menu Bar:**
+
+    -   We added a **"+" button** to the menu bar, which allows users to **create events**.
+
+    -   The **Create Event page** includes a **location autocomplete feature** to help users select a location easily.
+
+-   **Home Page Display:**
+
+    -   After creating an event, the event is displayed on the **home page** for users to view.
+
+-   **Future Enhancements:**
+
+    -   In the next sprint, we will work on **integrating the frontend with the backend** to make the event creation and other features fully functional.
 ---
 
 ## **3. Unit and Cypress Tests**
