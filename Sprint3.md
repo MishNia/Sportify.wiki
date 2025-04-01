@@ -174,6 +174,7 @@ During Sprint 3, the backend team implemented the event management system. An ev
         * Should allow a valid user to join an existing event and update participant list.  
         * Should return `ErrAlreadyJoined` if the same user attempts to join the event again.  
         * Should return an error when attempting to join a non-existent event.  
+- Also updated all existing tests to work with auth middleware
     
 
 
