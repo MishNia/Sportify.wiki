@@ -3,7 +3,7 @@
 
 ## **Work Completed in Sprint 3**
 
-During Sprint 3, the backend team implemented the event management system. An event denotes a sport event that any user can create, and other users can join. This includes endpoints for creating, updating, joining, and deleting sports events, along with database schema enhancements.
+During Sprint 3, the backend team implemented the event management system. An event denotes a sport event that any user can create, and other users can join. This includes endpoints for creating, updating, joining, and deleting sports events, along with database schema enhancements. On the Frontend part the site went into major look overhaul for making it more aesthetically pleasing so it now has a new background and custom logo and we added the my profile page which displays the profile information for each user and now there is also a "+" symbol on the nav bar from which you can create events which has the location autocomplete feature implemented though google maps api, the event gets displayed on home page after creation and the enhancement which we'll be working on is making it all integrated with the backend by the next sprint.
 
 ---
 ## Issues for Sprint 3
@@ -16,6 +16,14 @@ During Sprint 3, the backend team implemented the event management system. An ev
 | [50](https://github.com/MishNia/Sportify/issues/50)           | Join Event API        | Develop API to allow users to join events. | Completed   |
 | [51](https://github.com/MishNia/Sportify/issues/51)           | Leave Event API       | Implement API to allow users to leave events. | Completed   |
 | [52](https://github.com/MishNia/Sportify/issues/52)           | Delete Event API      | Create API to delete existing events.    | Completed   |
+| [61](https://github.com/MishNia/Sportify/issues/61)           | New Event tile     | Generate new event till on home page   | Completed   |
+| [60](https://github.com/MishNia/Sportify/issues/60)           | unit tests for new page      | write tests for new pages and features    | Completed  |
+| [59](https://github.com/MishNia/Sportify/issues/59)           | Integrate Google map api      | add address api in event create form   | Completed   |
+| [58](https://github.com/MishNia/Sportify/issues/58)           | add event create to the nav bar      | Add option to create events on home page    | Completed   |
+| [57](https://github.com/MishNia/Sportify/issues/57)           | Event create page      | frontend for the page for event creation    | Completed   |
+| [56](https://github.com/MishNia/Sportify/issues/56)           | MyProfile Page     | frontend for the MyProfile page    | Completed   |
+
+
 
 ---
 
@@ -135,6 +143,96 @@ During Sprint 3, the backend team implemented the event management system. An ev
 ---
 
 ## **3. Unit and Cypress Tests**
+### Frontend Unit Tests for Sprint 3
+- src/_test_/:
+
+    * CreateEvent_test
+
+        -   **Test Purpose**:
+
+    -   The test checks that the **`CreateEvent`** form renders correctly with all required fields and elements (heading, form fields, and submit button).
+
+        -   **Test Setup**:
+
+          -   **`render`**: The `render` function from React Testing Library is used to render the **`CreateEvent`** component within a **`BrowserRouter`** wrapper. This is necessary because the component likely uses routing via `react-router-dom`.
+
+        -   **Check for Heading**:
+
+          -   **`expect(screen.getByRole('heading', { name: /Create Event/i }))`**:
+
+          -   This checks that the heading with the text **"Create Event"** is present in the DOM. The regular expression `/Create Event/i` ensures that it is case-insensitive.
+
+        -   **Check for Form Fields**:
+
+            -   **`expect(screen.getByLabelText(/Event Title/i))`**:
+
+            -   This checks that the form input field for "Event Title" is present in the DOM. The `getByLabelText` method looks for form fields by their associated label text.
+
+        -   Similarly, the other **form fields** checked are:
+
+        -   **`Description`**
+
+        -   **`Sport`**
+
+        -   **`Maximum Players`**
+
+        -   **`Location`**
+
+        -   **`Date and Time`**
+
+        -   **Check for Submit Button**:
+
+          -   **`expect(screen.getByRole('button', { name: /Create Event/i }))`**:
+
+          -   This checks that the submit button labeled **"Create Event"** is present and can be interacted with. The `getByRole` method is used to find buttons or other interactive elements by their role.
+
+        -   **Assertions**:
+
+         -   Each `expect()` statement asserts that a specific element (heading, form field, or button) is rendered correctly. If any of these elements are missing, the test will fail.
+
+    * MyProfile.test.js
+    *-   **Test Setup**:
+
+        -   The **`render`** function from React Testing Library is used to render the **`MyProfile`** component wrapped in **`MemoryRouter`** (to handle routing in tests).
+
+        -   **`useNavigate`** from `react-router-dom` is mocked using **`jest.fn()`** to simulate navigation during the tests.
+
+     -   **Test 1: "should render the My profile form correctly"**:
+
+         -   Verifies that all required input fields (First Name, Last Name, Age, Gender, and Sports dropdown) are rendered correctly on the page.
+
+         -   **Assertions**: Check for placeholders and text content in the form.
+
+     -   **Test 2: "should allow user to enter profile details"**:
+
+         -   Simulates user input by firing **`change`** events on the form fields (First Name, Last Name, Age).
+
+         -   **Assertions**: Ensures that the form fields' values are updated correctly after user input.
+
+     -   **Test 3: "should allow user to select gender"**:
+
+         -   Simulates the selection of a gender from a dropdown.
+
+         -   **Assertions**: Checks if the selected gender value is updated correctly after user interaction.
+
+     -   **Test 4: "should open and close sports dropdown"**:
+
+         -   Simulates opening and closing the sports dropdown.
+
+         -   **Assertions**: Ensures that the dropdown content (e.g., "Football") is displayed when opened and hidden when closed.
+
+     -   **Test 5: "should allow user to select and deselect sports preferences"**:
+
+         -   Simulates selecting and deselecting a sports preference checkbox (e.g., "Football").
+
+         -   **Assertions**: Ensures that the checkbox toggles between checked and unchecked states as expected.
+
+     -   **Test 6: "should navigate to /home when form is submitted"**:
+
+         -   Simulates clicking the "Update" button to submit the form.
+
+         -   **Assertions**: Ensures that clicking the button triggers navigation to the `/home` route (via the mocked `useNavigate` function).
+
 ### Backend Unit Tests for Sprint 3
 - cmd/api/events_test:
     * createEventHandler_test
