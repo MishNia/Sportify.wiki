@@ -2,7 +2,7 @@
 
 ## **Work Completed in Sprint 4**
 
-In Sprint 4, we focused on enhancing the user interaction features and making the platform more integrated and intuitive. We implemented **chat functionality for event participants**, enabling smoother communication within events. The backend was refined to better support frontend needs, such as **adding missing participant and owner details** in the event queries and **fixing endpoint inconsistencies**. Additionally, **Google SSO** was finally integrated for login, and the **frontend was synced with backend APIs** to bring full-stack functionality to the platform.
+In Sprint 4, we focused on enhancing the user interaction features and making the platform more integrated and intuitive. We implemented chat functionality for event participants, enabling smoother communication within events. The backend was refined to better support frontend needs, such as adding missing participant and owner details in the event queries and fixing endpoint inconsistencies. Additionally, Google SSO was finally integrated for login, and the frontend was synced with backend APIs to bring full-stack functionality to the platform. Over this sprint, our frontend team implemented several significant enhancements to the Sportify platform, dramatically improving both functionality and user experience. We completely revamped the Home page with an intuitive search feature that allows users to filter events by title or description, complemented by a clean card-based UI displaying event details with sport-specific emojis and participant counts. The EventDetails page received a major upgrade with an interactive map integration, real-time participant tracking, and a WebSocket-powered chat system enabling event attendees to communicate seamlessly. We also refined the event creation workflow with Google Maps location selection, making it easier for users to precisely pinpoint event locations. The authentication flow was strengthened with proper JWT token handling and profile verification, ensuring users are directed to appropriate pages based on their profile status. Additionally, we implemented responsive design improvements across all pages, enhanced navigation between components, and added visual feedback for user actions like joining or leaving events. These frontend changes collectively create a more cohesive, intuitive, and engaging platform for sports enthusiasts to connect and organize activities.
 
 ---
 
@@ -78,7 +78,52 @@ To support Google SSO, we made several database updates:
 
 ---
 
-## **6. API Documentation & Backend Endpoints**
+## 6. Major Frontend Changes and enhancements - 
+
+### Home Page Enhancements
+- **Intuitive Search Feature**: Implemented dynamic filtering of events by title or description, allowing users to quickly find relevant activities.
+
+### Event Details Improvements
+- **Interactive Map Integration**: Added map visualization of event locations to help users easily find where activities are taking place.
+
+### Profile Page Development
+- **Comprehensive User Profiles**: Created a robust profile page where users can manage personal information, sports preferences, and view a personalized dashboard of their activity.
+
+### My Events Dashboard
+- **Event Management Interface**: Added sections in the profile page that display events created by the user and events they've joined, enabling easy tracking and management of sports activities.
+
+### Event Creation Workflow
+- **Streamlined Event Creation**: Developed an intuitive form with validation for creating new sports events with all necessary details including title, sport type, location, and participant limits.
+
+### Event Update Functionality
+- **Event Modification System**: Implemented a dedicated page for event owners to update event details, with pre-populated fields and real-time validation for a seamless editing experience.
+
+### Real-time Communication
+- **WebSocket-powered Chat System**: Enabled seamless communication between event participants through a real-time messaging interface.
+
+### Location Selection
+- **Google Maps Integration**: Refined event creation workflow with precise location selection capabilities for more accurate event coordination.
+
+### Authentication Enhancements
+- **JWT Token Handling**: Strengthened user authentication with proper token management and profile verification for secure access control.
+
+### UI/UX Improvements
+- **Responsive Design**: Implemented responsive layouts across all pages for optimal viewing on various devices and screen sizes.
+
+### Navigation Refinements
+- **Enhanced Component Navigation**: Improved the flow between different sections of the application for a more intuitive user journey.
+
+### User Feedback
+- **Visual Action Feedback**: Added clear visual indicators for user actions like joining or leaving events to improve interaction clarity.
+
+### Backend and Frontend Integration
+- **Seamless API Communication**: Optimized the data exchange between React frontend and Go backend through standardized API calls, implementing proper error handling and state management to ensure consistent user experience across all features.
+
+
+---
+
+
+## **7. API Documentation & Backend Endpoints**
 
 ### **Event APIs**
 
@@ -145,7 +190,7 @@ Authorization: Bearer JWT_TOKEN_HERE
 
 ---
 
-## **7. Backend Unit Tests**
+## **8. Backend Unit Tests**
 
 ### **WebSocket and Chat Tests**
 
@@ -198,13 +243,13 @@ These tests ensure the reliability and security of our chat and WebSocket implem
 
 ---
 
-## **8. Github Repository Link**
+## **9. Github Repository Link**
 Here's our Github Repository for Sportify - [Sportify Repo](https://github.com/MishNia/Sportify)
 
-## **9. Github Project**
+## **10. Github Project**
 Here's our Github Project Board - [Sportify Project Board](https://github.com/users/MishNia/projects/1)
 
-## **10. Docs**
+## **11. Docs**
 This document is also available in our [Github Wiki Page](https://github.com/MishNia/Sportify/wiki/Sprint4)
 
 We have also updated our [Design Docs](https://github.com/MishNia/Sportify/tree/main/documentation) with the latest architecture and changes in this sprint.
