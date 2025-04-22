@@ -145,13 +145,66 @@ Authorization: Bearer JWT_TOKEN_HERE
 
 ---
 
-## **7. Github Repository Link**
+## **7. Backend Unit Tests**
+
+### **WebSocket and Chat Tests**
+
+The backend includes comprehensive unit tests for the WebSocket and chat functionality, ensuring reliable real-time communication:
+
+#### WebSocket Hub Tests (`backend/internal/websocket/websocket_test.go`):
+1. `TestNewHub`: Verifies proper hub initialization with all required channels and maps
+2. `TestHubRun`: Tests the hub's main event loop, including:
+   - Client registration
+   - Client unregistration
+   - Message broadcasting
+3. `TestHandleWebSocket`: Tests WebSocket connection handling:
+   - Connection establishment
+   - Message sending/receiving
+   - Client registration in the hub
+4. `TestMessageBroadcast`: Validates message broadcasting between multiple clients:
+   - Message delivery to all connected clients
+   - Proper message formatting
+   - Correct sender information
+5. `TestMessageHistory`: Ensures new clients receive message history when joining:
+   - Message storage
+   - History retrieval
+   - Proper message ordering
+6. `TestMessageJSON`: Verifies proper JSON serialization/deserialization of chat messages
+
+#### Event Integration Tests (`backend/cmd/api/events_test.go`):
+1. `TestEventStore_Join`: Tests event joining functionality:
+   - Successful join operation
+   - Duplicate join prevention
+   - Invalid event handling
+2. `TestCreateEventHandler`: Validates event creation with WebSocket support
+3. `TestGetEventHandler`: Tests event retrieval with participant information
+4. `TestUpdateEventHandler`: Ensures proper event updates
+5. `TestDeleteEventHandler`: Verifies event deletion and cleanup
+
+#### Authentication Tests (`backend/internal/auth/jwt_test.go`):
+1. `TestJWTAuthenticator_GenerateToken`: Validates token generation for WebSocket authentication
+2. `TestJWTAuthenticator_ValidateToken_Success`: Tests successful token validation
+3. `TestJWTAuthenticator_ValidateToken_InvalidToken`: Verifies rejection of invalid tokens
+4. `TestJWTAuthenticator_ValidateToken_WrongSecret`: Ensures token security
+
+These tests ensure the reliability and security of our chat and WebSocket implementation, covering:
+- Connection handling
+- Message broadcasting
+- Authentication and authorization
+- Error handling
+- Data persistence
+- Real-time communication
+- Client management
+
+---
+
+## **8. Github Repository Link**
 Here's our Github Repository for Sportify - [Sportify Repo](https://github.com/MishNia/Sportify)
 
-## **8. Github Project**
+## **9. Github Project**
 Here's our Github Project Board - [Sportify Project Board](https://github.com/users/MishNia/projects/1)
 
-## **9. Docs**
+## **10. Docs**
 This document is also available in our [Github Wiki Page](https://github.com/MishNia/Sportify/wiki/Sprint4)
 
 We have also updated our [Design Docs](https://github.com/MishNia/Sportify/tree/main/documentation) with the latest architecture and changes in this sprint.
