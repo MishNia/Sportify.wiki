@@ -119,6 +119,28 @@ To support Google SSO, we made several database updates:
 ### Backend and Frontend Integration
 - **Seamless API Communication**: Optimized the data exchange between React frontend and Go backend through standardized API calls, implementing proper error handling and state management to ensure consistent user experience across all features.
 
+### Jest Unit Tests
+- `src/__tests__/CreateEvent.test.js` - Tests for event creation form rendering and validation
+- `src/__tests__/Login.test.js` - Tests for login form functionality and navigation
+- `src/__tests__/Main.test.js` - Tests for main landing page components and navigation
+- `src/App.test.js` - Basic tests for the main App component
+
+### Cypress End-to-End Tests
+- `cypress/e2e/login.cy.js` - End-to-end tests for login flow, profile access, and event creation
+
+### Cypress Component Tests
+- `cypress/component/Main.cy.js` - Component tests for the main landing page navigation and UI elements
+- `cypress/component/Profile.cy.js` - Component tests for profile creation form validation and interactions
+- `cypress/component/MyProfile.cy.js` - Component tests for user profile dashboard and event management
+- `cypress/component/Register.cy.js` - Component tests for user registration form validation and navigation
+- `cypress/component/Forgotpass.cy.js` - Component tests for password reset functionality
+
+### Testing Configuration
+- `jest.config.js` - Jest configuration with JSDOM environment setup
+- `jest.setup.js` - Global test setup with testing library imports
+- `cypress.config.js` - Cypress configuration with webpack preprocessor
+- `src/setupTests.js` - Setup file for React Testing Library
+
 
 ---
 
